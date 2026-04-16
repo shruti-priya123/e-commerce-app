@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>QuickCart</title>
+<link rel="stylesheet" href="style.css">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark bg-dark px-4">
+<h3 class="text-white">QuickCart</h3>
+
+<input type="text" id="search" placeholder="Search products..." class="form-control w-25">
+
+<select id="categoryFilter" class="form-select w-25">
+<option value="all">All Categories</option>
+</select>
+
+<select id="sortPrice" class="form-select w-25">
+<option value="default">Sort Price</option>
+<option value="low">Low to High</option>
+<option value="high">High to Low</option>
+</select>
+
+<button class="btn btn-warning">
+Cart 🛒 <span id="cartCount">0</span>
+</button>
+</nav>
+
+
+<div class="container mt-4">
+<div id="loader">Loading products...</div>
+<div class="row" id="productContainer"></div>
+</div>
+
+
+<div class="modal fade" id="productModal" tabindex="-1">
+<div class="modal-dialog">
+<div class="modal-content">
+
+<div class="modal-header">
+<h5 class="modal-title" id="modalTitle"></h5>
+<button class="btn-close" data-bs-dismiss="modal"></button>
+</div>
+
+<div class="modal-body">
+<img id="modalImage" class="img-fluid mb-3"/>
+<p id="modalDescription"></p>
+<h4 id="modalPrice"></h4>
+<p id="modalRating"></p>
+</div>
+
+</div>
+</div>
+</div>
+
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
